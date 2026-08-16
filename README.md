@@ -245,7 +245,7 @@ Directed digital branding, social media, photography and videography for technic
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/havyas-m-p)
+[LinkedIn](https://www.linkedin.com/in/havyas-m-p-946719295)
 
 [Email](mailto:havyashavi007@gmail.com)
 
